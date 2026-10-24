@@ -1,0 +1,252 @@
+{
+  "protocol": "five-fold cross-validation by patient subject",
+  "evaluation_windows": "common three-history held-out windows",
+  "n_folds": 5,
+  "split_seed": 42,
+  "model_seed": 0,
+  "fold_mapping_note": "Each model uses its own leakage-free patient folds; k=1 OOF predictions are restricted to the common k=3 target set.",
+  "three_history_folds": [
+    {
+      "fold": 0,
+      "n_samples": 2425,
+      "n_patients": 17,
+      "raw_ssim": {
+        "identity": 0.45500270333486736,
+        "three_history": 0.5745735739678451,
+        "three_history_clinical": 0.5755001398460152
+      },
+      "gaussian_sigma20_ssim": {
+        "identity": 0.9005790543556214,
+        "three_history": 0.9134387421362179,
+        "three_history_clinical": 0.9124433790531356
+      }
+    },
+    {
+      "fold": 1,
+      "n_samples": 2120,
+      "n_patients": 17,
+      "raw_ssim": {
+        "identity": 0.510966262052644,
+        "three_history": 0.6340428161171248,
+        "three_history_clinical": 0.6323957587188145
+      },
+      "gaussian_sigma20_ssim": {
+        "identity": 0.9020898886446683,
+        "three_history": 0.9246805942283487,
+        "three_history_clinical": 0.9182758589960495
+      }
+    },
+    {
+      "fold": 2,
+      "n_samples": 2740,
+      "n_patients": 17,
+      "raw_ssim": {
+        "identity": 0.4666655078421544,
+        "three_history": 0.5807401123708182,
+        "three_history_clinical": 0.5795704818990108
+      },
+      "gaussian_sigma20_ssim": {
+        "identity": 0.8916017174720764,
+        "three_history": 0.9066065135663444,
+        "three_history_clinical": 0.9047993496386674
+      }
+    },
+    {
+      "fold": 3,
+      "n_samples": 2520,
+      "n_patients": 17,
+      "raw_ssim": {
+        "identity": 0.5036889112184918,
+        "three_history": 0.6138656406175522,
+        "three_history_clinical": 0.6158141075618684
+      },
+      "gaussian_sigma20_ssim": {
+        "identity": 0.8965345691120814,
+        "three_history": 0.9104671315541343,
+        "three_history_clinical": 0.9150860646414378
+      }
+    },
+    {
+      "fold": 4,
+      "n_samples": 3250,
+      "n_patients": 17,
+      "raw_ssim": {
+        "identity": 0.4951543966440054,
+        "three_history": 0.6068563767946683,
+        "three_history_clinical": 0.6073829394120437
+      },
+      "gaussian_sigma20_ssim": {
+        "identity": 0.8856116384359507,
+        "three_history": 0.9077249840956468,
+        "three_history_clinical": 0.9003216573275052
+      }
+    }
+  ],
+  "one_history_folds": [
+    {
+      "fold": 0,
+      "n_samples": 2620,
+      "n_patients": 18,
+      "raw_ssim": {
+        "identity": 0.49195882464183194,
+        "one_history": 0.5989921135756806
+      },
+      "gaussian_sigma20_ssim": {
+        "identity": 0.9136967514307445,
+        "one_history": 0.9183522296315841
+      }
+    },
+    {
+      "fold": 1,
+      "n_samples": 2345,
+      "n_patients": 17,
+      "raw_ssim": {
+        "identity": 0.5097262917296973,
+        "one_history": 0.6110356302403692
+      },
+      "gaussian_sigma20_ssim": {
+        "identity": 0.9122091293334961,
+        "one_history": 0.918023123263296
+      }
+    },
+    {
+      "fold": 2,
+      "n_samples": 2800,
+      "n_patients": 17,
+      "raw_ssim": {
+        "identity": 0.45495392288480485,
+        "one_history": 0.565634833403996
+      },
+      "gaussian_sigma20_ssim": {
+        "identity": 0.883490776845387,
+        "one_history": 0.8975985421453203
+      }
+    },
+    {
+      "fold": 3,
+      "n_samples": 2620,
+      "n_patients": 17,
+      "raw_ssim": {
+        "identity": 0.4745474605159905,
+        "one_history": 0.5770932107481338
+      },
+      "gaussian_sigma20_ssim": {
+        "identity": 0.8871182301572261,
+        "one_history": 0.8938187464502931
+      }
+    },
+    {
+      "fold": 4,
+      "n_samples": 2670,
+      "n_patients": 16,
+      "raw_ssim": {
+        "identity": 0.5027774400032415,
+        "one_history": 0.602052531617411
+      },
+      "gaussian_sigma20_ssim": {
+        "identity": 0.8785725070296155,
+        "one_history": 0.8916479475042793
+      }
+    }
+  ],
+  "raw_ssim": {
+    "identity": {
+      "fold_values": [
+        0.45500270333486736,
+        0.510966262052644,
+        0.4666655078421544,
+        0.5036889112184918,
+        0.4951543966440054
+      ],
+      "fold_mean": 0.4862955562184326,
+      "fold_sd": 0.024260219594273654,
+      "pooled_oof": 0.48593193167290527
+    },
+    "one_history": {
+      "fold_values": [
+        0.5989921135756806,
+        0.6110356302403692,
+        0.565634833403996,
+        0.5770932107481338,
+        0.602052531617411
+      ],
+      "fold_mean": 0.5909616639171181,
+      "fold_sd": 0.018869564973468853,
+      "pooled_oof": 0.5902320869851961
+    },
+    "three_history": {
+      "fold_values": [
+        0.5745735739678451,
+        0.6340428161171248,
+        0.5807401123708182,
+        0.6138656406175522,
+        0.6068563767946683
+      ],
+      "fold_mean": 0.6020157039736017,
+      "fold_sd": 0.02447095380947242,
+      "pooled_oof": 0.6011462454136557
+    },
+    "three_history_clinical": {
+      "fold_values": [
+        0.5755001398460152,
+        0.6323957587188145,
+        0.5795704818990108,
+        0.6158141075618684,
+        0.6073829394120437
+      ],
+      "fold_mean": 0.6021326854875506,
+      "fold_sd": 0.024232961002358475,
+      "pooled_oof": 0.6013126060634862
+    }
+  },
+  "gaussian_sigma20_ssim": {
+    "identity": {
+      "fold_values": [
+        0.9005790543556214,
+        0.9020898886446683,
+        0.8916017174720764,
+        0.8965345691120814,
+        0.8856116384359507
+      ],
+      "fold_mean": 0.8952833736040796,
+      "fold_sd": 0.006764529267731652,
+      "pooled_oof": 0.8944334290074188
+    },
+    "one_history": {
+      "fold_values": [
+        0.9183522296315841,
+        0.918023123263296,
+        0.8975985421453203,
+        0.8938187464502931,
+        0.8916479475042793
+      ],
+      "fold_mean": 0.9038881177989546,
+      "fold_sd": 0.01322669347084203,
+      "pooled_oof": 0.9034567689950418
+    },
+    "three_history": {
+      "fold_values": [
+        0.9134387421362179,
+        0.9246805942283487,
+        0.9066065135663444,
+        0.9104671315541343,
+        0.9077249840956468
+      ],
+      "fold_mean": 0.9125835931161385,
+      "fold_sd": 0.007260848553326413,
+      "pooled_oof": 0.9118343183794317
+    },
+    "three_history_clinical": {
+      "fold_values": [
+        0.9124433790531356,
+        0.9182758589960495,
+        0.9047993496386674,
+        0.9150860646414378,
+        0.9003216573275052
+      ],
+      "fold_mean": 0.9101852619313592,
+      "fold_sd": 0.007430906203278409,
+      "pooled_oof": 0.9092786290690342
+    }
+  }
+}

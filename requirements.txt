@@ -1,0 +1,10 @@
+# Tested with Python 3.11, torch 2.11.0 (CUDA 12.8), torchvision 0.26.0
+torch>=2.0
+torchvision>=0.15
+numpy
+pandas
+openpyxl
+scikit-image
+matplotlib
+tqdm
+Pillow

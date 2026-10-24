@@ -1,0 +1,65 @@
+{
+  "protocol": "five-fold cross-validation by patient subject",
+  "n_folds": 5,
+  "split_seed": 42,
+  "model_seed": 0,
+  "rows": [
+    {
+      "model": "cond",
+      "training_labels": "Matched",
+      "fold_visit_rates": [
+        71.60493827160494,
+        73.11320754716981,
+        74.08759124087592,
+        75.0,
+        73.23076923076923
+      ],
+      "fold_mean": 73.40730125808399,
+      "fold_sd": 1.2615120635258228,
+      "pooled_oof_visit_rate": 73.4303215926493,
+      "patient_macro_rate": 72.39754574112179,
+      "patient_cluster_ci": [
+        69.40978210001988,
+        77.41216890979972
+      ]
+    },
+    {
+      "model": "shuf",
+      "training_labels": "Row permutation",
+      "fold_visit_rates": [
+        60.90534979423868,
+        41.509433962264154,
+        61.67883211678832,
+        47.61904761904761,
+        45.53846153846154
+      ],
+      "fold_mean": 51.45022500616007,
+      "fold_sd": 9.252972255303582,
+      "pooled_oof_visit_rate": 51.53139356814701,
+      "patient_macro_rate": 50.966022201391546,
+      "patient_cluster_ci": [
+        47.248251463890696,
+        55.55555555555556
+      ]
+    },
+    {
+      "model": "patient_shuf",
+      "training_labels": "Patient-block",
+      "fold_visit_rates": [
+        54.73251028806584,
+        53.77358490566038,
+        44.52554744525548,
+        56.74603174603175,
+        48.30769230769231
+      ],
+      "fold_mean": 51.61707333854115,
+      "fold_sd": 5.047386605309587,
+      "pooled_oof_visit_rate": 51.22511485451761,
+      "patient_macro_rate": 49.2006217417305,
+      "patient_cluster_ci": [
+        46.66080013736264,
+        55.393512530215375
+      ]
+    }
+  ]
+}
